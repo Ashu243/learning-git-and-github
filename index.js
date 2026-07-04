@@ -5,16 +5,6 @@ const name1 = 'Ashu'
 // because in javascript there is already a built in global property property called window.name
 
 function sayhello(){
-    console.log(`hello ${name1}`)
+    console.log(`hello ${name}`)
 }
 sayhello()
-
-function isAdult(age){
-    if(age>18){
-        console.log('you are an adult')
-    } else{
-        console.log('you are a minor')
-    }
-}
-
-isAdult(age)
