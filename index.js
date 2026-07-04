@@ -8,3 +8,7 @@ function sayhello(){
     console.log(`hello ${name}`)
 }
 sayhello()
+
+function feat(){
+    console.log("this is a new feature")
+}
